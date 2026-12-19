@@ -1,0 +1,3 @@
+# OmniWM: solo se versiona settings.luau; el resto lo genera OmniWM
+/omniwm/.config/omniwm/*
+!/omniwm/.config/omniwm/settings.luau
