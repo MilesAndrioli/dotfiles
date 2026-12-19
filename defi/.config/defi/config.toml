@@ -1,0 +1,61 @@
+[layout]
+default_column_width = 0.85
+preset_column_widths = [0.5, 0.85, 1.0]
+center_focused_column = "on-overflow"
+gaps = 12
+default_column_display = "normal"
+always_center_single_column = true
+
+[layout.monitors."Built-in Retina Display"]
+default_column_width = 0.9
+preset_column_widths = [0.5, 0.9, 1.0]
+
+[input]
+focus_follows_mouse = true
+focus_follows_mouse_max_scroll_amount = 0.0
+scroll_gestures = true
+scroll_gesture_fingers = 3
+scroll_gesture_snap = true
+haptics = true
+overview_gesture = true
+overview_gesture_fingers = 4
+focus_follows_mouse_delay_ms = 0
+scroll_gesture_modifier = "none"
+scroll_gesture_speed = 4.0
+overview_gesture_focuses_hovered = false
+
+[decorations.borders]
+enabled = false
+inactive_dim = 0.15
+inactive_enabled = false
+placement = "inside"
+width = 1.0
+color = "#FFFFFFFF"
+floating_color = "#FFFF2600"
+capture_enabled = false
+
+[menu_bar]
+workspace_style = "name"
+columns = false
+columns_width = 60.0
+show = "current"
+indicator = "box"
+enabled = true
+inactive_style = "filled"
+equal_width = false
+
+[animation]
+enabled = true
+stiffness = 600.0
+damping_ratio = 1.0
+
+[overview]
+pinch_zoom = true
+free_scroll = true
+zoom = 0.3
+window_corner_radius = 12.0
+window_previews = true
+search_bar = false
+
+[workspaces]
+show_name_on_switch = false
