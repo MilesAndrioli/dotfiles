@@ -4,8 +4,8 @@ window-padding-x = 16
 window-padding-y = 16
 
 theme = monochrome-dark
-background-opacity = 0.85
-background-blur = 60
+background-opacity = 0.925
+background-blur = 0
 
 keybind = super+e=next_tab
 keybind = super+q=previous_tab
