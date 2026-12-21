@@ -1,61 +1,136 @@
+show_cheatsheet_on_modifier_hold = false
+disabled_keys = [
+    "mod-h",
+    "mod-l",
+    "mod-k",
+    "mod-j",
+    "mod-home",
+    "mod-end",
+    "mod-i",
+    "mod-u",
+    "mod-pageup",
+    "mod-pagedown",
+    "mod-shift-tab",
+
+    "mod-cmd-h",
+    "mod-cmd-l",
+    "mod-cmd-k",
+    "mod-cmd-j",
+    "mod-cmd-home",
+    "mod-cmd-end",
+    "mod-cmd-i",
+    "mod-cmd-u",
+    "mod-cmd-pageup",
+    "mod-cmd-pagedown",
+
+    "mod-shift-i",
+    "mod-shift-u",
+    "mod-shift-left",
+    "mod-shift-right",
+    "mod-shift-h",
+    "mod-shift-l",
+    "mod-shift-k",
+    "mod-shift-j",
+    "mod-shift-cmd-left",
+    "mod-shift-cmd-right",
+    "mod-shift-cmd-up",
+    "mod-shift-cmd-down",
+    "mod-shift-cmd-h",
+    "mod-shift-cmd-l",
+    "mod-shift-cmd-k",
+    "mod-shift-cmd-j",
+
+    "mod-shift-p",
+
+    "mod-shift-s",
+    "mod-v",
+    "mod-shift-v",
+    "mod-shift-comma",
+    "mod-shift-period",
+
+    "mod-shift-slash",
+]
+
+[keys]
+"mod-up" = "focus-window-or-workspace up"
+"mod-down" = "focus-window-or-workspace down"
+"mod-cmd-tab" = "recent-windows previous"
+
+"mod-cmd-up" = "move-window-or-to-workspace up"
+"mod-cmd-down" = "move-window-or-to-workspace down"
+
+"mod-shift-up" = "reorder-workspace up"
+"mod-shift-down" = "reorder-workspace down"
+
+"mod-cmd-p" = "pin-column right"
+
+"mod-cmd-s" = "spawn-sh if defi list-windows --json | jq -e 'any(.windows[]; .focused and .scratchpad)' >/dev/null; then defi toggle-floating; else defi toggle-scratchpad-window; fi"
+"mod-comma" = "focus-floating previous"
+"mod-period" = "focus-floating next"
+
+"mod-cmd-slash" = "toggle-cheatsheet"
+
+[input]
+focus_follows_mouse = true
+focus_follows_mouse_delay_ms = 0
+focus_follows_mouse_max_scroll_amount = 0.0
+mouse_follows_focus = true
+
+scroll_gestures = true
+scroll_gesture_fingers = 3
+scroll_gesture_modifier = "none"
+scroll_gesture_speed = 2.75
+scroll_gesture_snap = true
+haptics = true
+
+overview_gesture = true
+overview_gesture_fingers = 4
+overview_gesture_focuses_hovered = false
+
 [layout]
-default_column_width = 0.85
-preset_column_widths = [0.5, 0.85, 1.0]
-center_focused_column = "on-overflow"
-gaps = 12
+default_column_width = 0.5
+preset_column_widths = [0.5, 0.75, 1.0]
 default_column_display = "normal"
+gaps = 12
+center_focused_column = "on-overflow"
 always_center_single_column = true
 
 [layout.monitors."Built-in Retina Display"]
 default_column_width = 0.9
 preset_column_widths = [0.5, 0.9, 1.0]
 
-[input]
-focus_follows_mouse = true
-focus_follows_mouse_max_scroll_amount = 0.0
-scroll_gestures = true
-scroll_gesture_fingers = 3
-scroll_gesture_snap = true
-haptics = true
-overview_gesture = true
-overview_gesture_fingers = 4
-focus_follows_mouse_delay_ms = 0
-scroll_gesture_modifier = "none"
-scroll_gesture_speed = 4.0
-overview_gesture_focuses_hovered = false
-
-[decorations.borders]
-enabled = false
-inactive_dim = 0.15
-inactive_enabled = false
-placement = "inside"
-width = 1.0
-color = "#FFFFFFFF"
-floating_color = "#FFFF2600"
-capture_enabled = false
-
-[menu_bar]
-workspace_style = "name"
-columns = false
-columns_width = 60.0
-show = "current"
-indicator = "box"
-enabled = true
-inactive_style = "filled"
-equal_width = false
+[workspaces]
+show_name_on_switch = false
 
 [animation]
 enabled = true
 stiffness = 600.0
 damping_ratio = 1.0
 
-[overview]
-pinch_zoom = true
-free_scroll = true
-zoom = 0.3
-window_corner_radius = 12.0
-window_previews = true
-search_bar = false
+[decorations.borders]
+enabled = false
+width = 1.0
+placement = "inside"
+color = "#FFFFFFFF"
+floating_color = "#FFFF2600"
+capture_enabled = false
+inactive_enabled = false
+inactive_dim = 0.15
 
-[workspaces]
-show_name_on_switch = false
+[overview]
+zoom = 0.3
+window_previews = true
+window_corner_radius = 12.0
+search_bar = false
+pinch_zoom = true
+free_scroll = false
+
+[menu_bar]
+enabled = true
+show = "current"
+indicator = "box"
+workspace_style = "name"
+inactive_style = "filled"
+equal_width = false
+columns = false
+columns_width = 60.0
