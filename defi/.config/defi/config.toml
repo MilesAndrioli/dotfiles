@@ -96,7 +96,7 @@ show_name_on_switch = false
 
 [animation]
 enabled = true
-stiffness = 600.0
+stiffness = 300.0
 damping_ratio = 1.0
 
 [decorations.borders]
