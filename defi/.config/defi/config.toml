@@ -1,3 +1,4 @@
+mod = "ctrl+shift"
 show_cheatsheet_on_modifier_hold = false
 disabled_keys = [
     "mod-h",
@@ -10,7 +11,6 @@ disabled_keys = [
     "mod-u",
     "mod-pageup",
     "mod-pagedown",
-    "mod-shift-tab",
 
     "mod-cmd-h",
     "mod-cmd-l",
@@ -23,32 +23,10 @@ disabled_keys = [
     "mod-cmd-pageup",
     "mod-cmd-pagedown",
 
-    "mod-shift-i",
-    "mod-shift-u",
-    "mod-shift-left",
-    "mod-shift-right",
-    "mod-shift-h",
-    "mod-shift-l",
-    "mod-shift-k",
-    "mod-shift-j",
-    "mod-shift-cmd-left",
-    "mod-shift-cmd-right",
-    "mod-shift-cmd-up",
-    "mod-shift-cmd-down",
-    "mod-shift-cmd-h",
-    "mod-shift-cmd-l",
-    "mod-shift-cmd-k",
-    "mod-shift-cmd-j",
+    "mod-semicolon",
+    "mod-quote",
 
-    "mod-shift-p",
-
-    "mod-shift-s",
     "mod-v",
-    "mod-shift-v",
-    "mod-shift-comma",
-    "mod-shift-period",
-
-    "mod-shift-slash",
 ]
 
 [keys]
@@ -59,8 +37,8 @@ disabled_keys = [
 "mod-cmd-up" = "move-window-or-to-workspace up"
 "mod-cmd-down" = "move-window-or-to-workspace down"
 
-"mod-shift-up" = "reorder-workspace up"
-"mod-shift-down" = "reorder-workspace down"
+"mod-alt-up" = "reorder-workspace up"
+"mod-alt-down" = "reorder-workspace down"
 
 "mod-cmd-p" = "pin-column right"
 
@@ -68,7 +46,13 @@ disabled_keys = [
 "mod-comma" = "focus-floating previous"
 "mod-period" = "focus-floating next"
 
-"mod-cmd-slash" = "toggle-cheatsheet"
+"mod-cmd-f" = "spawn-sh osascript -e 'tell application \"Finder\" to make new Finder window to home' -e 'tell application \"Finder\" to activate'"
+"mod-cmd-t" = "spawn-sh if [ -n \"$(lsappinfo find bundleid=com.mitchellh.ghostty)\" ]; then osascript -e 'tell application \"Ghostty\" to activate window (new window)'; else open -a Ghostty; fi"
+"mod-cmd-b" = "spawn-sh open -na 'Google Chrome'"
+"mod-cmd-e" = "spawn-sh zed -n"
+"mod-cmd-a" = "spawn-sh if [ -n \"$(lsappinfo find bundleid=com.anthropic.claudefordesktop)\" ]; then open 'claude://code/new?window=new&source=desktop_action'; else open -a Claude; fi"
+
+"mod-m" = "spawn-sh ~/.config/defi/toggle-wheel.sh"
 
 [input]
 focus_follows_mouse = true
@@ -98,6 +82,14 @@ always_center_single_column = true
 [layout.monitors."Built-in Retina Display"]
 default_column_width = 0.9
 preset_column_widths = [0.5, 0.9, 1.0]
+
+[[rules]]
+app_id = "com.apple.finder"
+initial_column_width = 0.5
+
+[[rules]]
+app_id = "com.mitchellh.ghostty"
+initial_column_width = 0.5
 
 [workspaces]
 show_name_on_switch = false
