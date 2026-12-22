@@ -115,7 +115,7 @@ window_previews = true
 window_corner_radius = 12.0
 search_bar = false
 pinch_zoom = true
-free_scroll = false
+free_scroll = true
 
 [menu_bar]
 enabled = true
