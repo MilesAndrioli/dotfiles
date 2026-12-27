@@ -10,8 +10,7 @@ show_cheatsheet_on_modifier_hold = false
 "mod-shift-up" = "reorder-workspace up"
 "mod-shift-down" = "reorder-workspace down"
 
-"mod-v" = "spawn-sh ~/.config/defi/float.sh"
-"mod-cmd-s" = "spawn-sh ~/.config/defi/float.sh scratchpad"
+"mod-cmd-s" = "spawn-sh ~/.config/defi/scratchpad.sh"
 
 "mod-cmd-f" = "spawn-sh osascript -e 'tell application \"Finder\" to make new Finder window to home' -e 'tell application \"Finder\" to activate'"
 "mod-cmd-t" = "spawn-sh if [ -n \"$(lsappinfo find bundleid=com.mitchellh.ghostty)\" ]; then osascript -e 'tell application \"Ghostty\" to activate window (new window)'; else open -a Ghostty; fi"
