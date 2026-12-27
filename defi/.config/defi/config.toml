@@ -1,22 +1,45 @@
+mod = "rctrl+ralt"
 show_cheatsheet_on_modifier_hold = false
 
 [keys]
 "mod-up" = "focus-window-or-workspace up"
 "mod-down" = "focus-window-or-workspace down"
 
+"mod-w" = "focus-window-or-workspace up"
+"mod-a" = "focus-column left"
+"mod-s" = "focus-window-or-workspace down"
+"mod-d" = "focus-column right"
+
 "mod-cmd-up" = "move-window-or-to-workspace up"
 "mod-cmd-down" = "move-window-or-to-workspace down"
+
+"mod-cmd-w" = "move-window-or-to-workspace up"
+"mod-cmd-a" = "move-column left"
+"mod-cmd-s" = "move-window-or-to-workspace down"
+"mod-cmd-d" = "move-column right"
+"mod-cmd-q" = "consume-or-expel-window left"
+"mod-cmd-e" = "consume-or-expel-window right"
 
 "mod-shift-up" = "reorder-workspace up"
 "mod-shift-down" = "reorder-workspace down"
 
-"mod-cmd-s" = "spawn-sh ~/.config/defi/scratchpad.sh"
+"mod-shift-w" = "reorder-workspace up"
+"mod-shift-s" = "reorder-workspace down"
 
-"mod-cmd-f" = "spawn-sh osascript -e 'tell application \"Finder\" to make new Finder window to home' -e 'tell application \"Finder\" to activate'"
-"mod-cmd-t" = "spawn-sh if [ -n \"$(lsappinfo find bundleid=com.mitchellh.ghostty)\" ]; then osascript -e 'tell application \"Ghostty\" to activate window (new window)'; else open -a Ghostty; fi"
-"mod-cmd-b" = "spawn-sh open -na 'Google Chrome'"
-"mod-cmd-e" = "spawn-sh zed -n"
-"mod-cmd-a" = "spawn-sh if [ -n \"$(lsappinfo find bundleid=com.anthropic.claudefordesktop)\" ]; then open 'claude://code/new?window=new&source=desktop_action'; else open -a Claude; fi"
+"mod-x" = "toggle-scratchpad"
+"mod-cmd-x" = "toggle-scratchpad-window"
+
+# If the overview is open, press Return to go to the selection.
+"mod-grave" = '''spawn-sh defi --json status | grep -q '"overviewOpen":true' && osascript -e 'tell app "System Events" to key code 36' || defi toggle-overview'''
+
+"lcmd-tab" = "recent-windows next app"
+"lcmd-shift-tab" = "recent-windows previous app"
+
+"mod-lalt-f" = '''spawn-sh osascript -e 'tell app "Finder" to make new Finder window to home' -e 'tell app "Finder" to activate' '''
+"mod-lalt-t" = '''spawn-sh [ "$(lsappinfo find bundleid=com.mitchellh.ghostty)" ] && osascript -e 'tell app "Ghostty" to activate window (new window)' || open -a Ghostty'''
+"mod-lalt-b" = "spawn-sh open -na 'Google Chrome'"
+"mod-lalt-e" = "spawn-sh zed -n"
+"mod-lalt-a" = '''spawn-sh [ "$(lsappinfo find bundleid=com.anthropic.claudefordesktop)" ] && open 'claude://code/new?window=new&source=desktop_action' || open -a Claude'''
 
 "mod-m" = "spawn-sh ~/.config/defi/toggle-wheel.sh"
 
@@ -27,7 +50,7 @@ mouse_follows_focus = true
 
 scroll_gestures = true
 scroll_gesture_fingers = 3
-scroll_gesture_modifier = "none"
+scroll_gesture_modifier = "cmd"
 scroll_gesture_speed = 2.75
 
 overview_gesture = true
@@ -57,8 +80,6 @@ damping_ratio = 1.0
 
 [decorations.borders]
 enabled = false
-width = 1.0
-color = "#9AFFFFFF"
 inactive_dim = 0.5
 
 [overview]

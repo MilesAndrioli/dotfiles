@@ -9,7 +9,7 @@
             "complex_modifications": {
                 "rules": [
                     {
-                        "description": "Caps Lock -> Ctrl + Shift (Defi mod)",
+                        "description": "Caps Lock -> right Ctrl + right Option (Defi mod)",
                         "manipulators": [
                             {
                                 "type": "basic",
@@ -21,8 +21,8 @@
                                 },
                                 "to": [
                                     {
-                                        "key_code": "left_control",
-                                        "modifiers": ["left_shift"]
+                                        "key_code": "right_control",
+                                        "modifiers": ["right_option"]
                                     }
                                 ]
                             }
