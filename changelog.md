@@ -5,12 +5,14 @@
 ### Defi
 
 - Caps + WASD mueve el foco y Caps + Cmd + WASD mueve la ventana, igual que las flechas. Dentro del scratchpad, Caps + WASD pasa de una ventana a otra.
+- Caps + Q / E cambia al ancho anterior o siguiente.
 - Caps + Cmd + Q / E mete la ventana en una pila o la saca.
 - Caps + Shift + W / S sube o baja el workspace.
 - Caps + Option + una letra abre una app. Antes era con Caps + Cmd.
-- Caps + X muestra u oculta el scratchpad. Caps + Cmd + X mete o saca la ventana.
+- Caps + Espacio muestra u oculta el scratchpad. Caps + Cmd + Espacio mete o saca la ventana.
 - Caps + ` abre el overview. Si ya está abierto, va a lo seleccionado.
 - Cmd + Tab recorre las ventanas de la misma app. Ya no abre el selector de apps de macOS.
+- Caps + K muestra u oculta la chuleta.
 - Las ventanas sin foco se oscurecen un 50 %.
 
 ### Karabiner

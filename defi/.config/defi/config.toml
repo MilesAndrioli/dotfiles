@@ -10,6 +10,9 @@ show_cheatsheet_on_modifier_hold = false
 "mod-s" = "focus-window-or-workspace down"
 "mod-d" = "focus-column right"
 
+"mod-q" = "cycle-width previous"
+"mod-e" = "cycle-width next"
+
 "mod-cmd-up" = "move-window-or-to-workspace up"
 "mod-cmd-down" = "move-window-or-to-workspace down"
 
@@ -26,8 +29,8 @@ show_cheatsheet_on_modifier_hold = false
 "mod-shift-w" = "reorder-workspace up"
 "mod-shift-s" = "reorder-workspace down"
 
-"mod-x" = "toggle-scratchpad"
-"mod-cmd-x" = "toggle-scratchpad-window"
+"mod-space" = "toggle-scratchpad"
+"mod-cmd-space" = "toggle-scratchpad-window"
 
 # If the overview is open, press Return to go to the selection.
 "mod-grave" = '''spawn-sh defi --json status | grep -q '"overviewOpen":true' && osascript -e 'tell app "System Events" to key code 36' || defi toggle-overview'''
@@ -41,6 +44,7 @@ show_cheatsheet_on_modifier_hold = false
 "mod-lalt-e" = "spawn-sh zed -n"
 "mod-lalt-a" = '''spawn-sh [ "$(lsappinfo find bundleid=com.anthropic.claudefordesktop)" ] && open 'claude://code/new?window=new&source=desktop_action' || open -a Claude'''
 
+"mod-k" = "toggle-cheatsheet"
 "mod-m" = "spawn-sh ~/.config/defi/toggle-wheel.sh"
 
 [input]
@@ -50,7 +54,7 @@ mouse_follows_focus = true
 
 scroll_gestures = true
 scroll_gesture_fingers = 3
-scroll_gesture_modifier = "cmd"
+scroll_gesture_modifier = "none"
 scroll_gesture_speed = 2.75
 
 overview_gesture = true
