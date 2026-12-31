@@ -29,7 +29,7 @@ show_cheatsheet_on_modifier_hold = false
 "mod-shift-w" = "reorder-workspace up"
 "mod-shift-s" = "reorder-workspace down"
 
-"mod-space" = "toggle-scratchpad"
+"mod-space" = "spawn-sh ~/.config/defi/scratchpad.sh"
 "mod-cmd-space" = "toggle-scratchpad-window"
 
 # If the overview is open, press Return to go to the selection.
@@ -50,7 +50,7 @@ show_cheatsheet_on_modifier_hold = false
 [input]
 focus_follows_mouse = true
 focus_follows_mouse_delay_ms = 0
-mouse_follows_focus = true
+mouse_follows_focus = false
 
 scroll_gestures = true
 scroll_gesture_fingers = 3

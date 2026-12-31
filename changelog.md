@@ -10,6 +10,7 @@
 - Caps + Shift + W / S sube o baja el workspace.
 - Caps + Option + una letra abre una app. Antes era con Caps + Cmd.
 - Caps + Espacio muestra u oculta el scratchpad. Caps + Cmd + Espacio mete o saca la ventana.
+- `scratchpad.sh` apaga `focus_follows_mouse` mientras el scratchpad tiene el foco. Así no queda detrás al mover el ratón.
 - Caps + ` abre el overview. Si ya está abierto, va a lo seleccionado.
 - Cmd + Tab recorre las ventanas de la misma app. Ya no abre el selector de apps de macOS.
 - Caps + K muestra u oculta la chuleta.
