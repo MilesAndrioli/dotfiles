@@ -10,9 +10,6 @@ show_cheatsheet_on_modifier_hold = false
 "mod-s" = "focus-window-or-workspace down"
 "mod-d" = "focus-column right"
 
-"mod-q" = "cycle-width previous"
-"mod-e" = "cycle-width next"
-
 "mod-cmd-up" = "move-window-or-to-workspace up"
 "mod-cmd-down" = "move-window-or-to-workspace down"
 
@@ -29,11 +26,11 @@ show_cheatsheet_on_modifier_hold = false
 "mod-shift-w" = "reorder-workspace up"
 "mod-shift-s" = "reorder-workspace down"
 
-"mod-space" = "spawn-sh ~/.config/defi/scratchpad.sh"
-"mod-cmd-space" = "toggle-scratchpad-window"
+"mod-x" = "spawn-sh ~/.config/defi/scratchpad.sh"
+"mod-cmd-x" = "toggle-scratchpad-window"
 
 # If the overview is open, press Return to go to the selection.
-"mod-grave" = '''spawn-sh defi --json status | grep -q '"overviewOpen":true' && osascript -e 'tell app "System Events" to key code 36' || defi toggle-overview'''
+"mod-space" = '''spawn-sh defi --json status | grep -q '"overviewOpen":true' && osascript -e 'tell app "System Events" to key code 36' || defi toggle-overview'''
 
 "lcmd-tab" = "recent-windows next app"
 "lcmd-shift-tab" = "recent-windows previous app"

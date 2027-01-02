@@ -1,5 +1,5 @@
 #!/bin/sh
-# Caps + Space: toggles the scratchpad, with focus_follows_mouse off until the focus leaves it.
+# Toggles the scratchpad, with focus_follows_mouse off until the focus leaves it.
 follow_mouse() { defi config set input.focus_follows_mouse "$1"; }
 
 follow_mouse false

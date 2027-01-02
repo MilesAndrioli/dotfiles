@@ -5,18 +5,18 @@
 | | Caps + 1 a 9 | Ir al workspace 1 a 9 |
 | | Cmd + Tab / Cmd + Shift + Tab | Ventana siguiente o anterior de la misma app |
 | | Caps + Tab / Caps + Shift + Tab | Ventana reciente siguiente o anterior, de cualquier app |
-| | Caps + ` | Abrir el overview, o ir a lo seleccionado si ya está abierto |
+| | Caps + Espacio | Abrir el overview, o ir a lo seleccionado si ya está abierto |
+| | Cmd + Q en el overview | Cerrar la app seleccionada con todas sus ventanas |
 | Mover | Caps + Cmd + A / D | Mover la columna a la izquierda o a la derecha |
 | | Caps + Cmd + W / S | Mover la ventana arriba o abajo. Al final de la pila, al workspace anterior o siguiente |
 | | Caps + Cmd + 1 a 9 | Mandar la columna al workspace 1 a 9 |
 | Workspaces | Caps + Shift + W / S | Subir o bajar el workspace actual |
-| Tamaño | Caps + Q / E | Ancho anterior o siguiente. Al llegar al último, vuelve al primero |
+| Tamaño | Caps + R | Ancho siguiente. Al llegar al último, vuelve al primero |
 | | Caps + F | Maximizar la columna o volver |
 | | Caps + C | Centrar la columna |
 | Pilas | Caps + Cmd + Q / E | Meter la ventana en la columna de al lado, o sacarla de la pila hacia ese lado |
-| Scratchpad | Caps + Espacio | Mostrar u ocultar el scratchpad |
-| | Caps + Cmd + Espacio | Meter la ventana en el scratchpad, o devolverla a la tira si ya está dentro |
-| | Caps + WASD | Moverte entre las ventanas del scratchpad cuando tiene el foco |
+| Scratchpad | Caps + X | Mostrar u ocultar el scratchpad |
+| | Caps + Cmd + X | Meter la ventana en el scratchpad, o devolverla a la tira si ya está dentro |
 | Apps | Caps + Option + F | Archivos: ventana nueva de Finder |
 | | Caps + Option + T | Terminal: ventana nueva de Ghostty |
 | | Caps + Option + B | Navegador: ventana nueva de Chrome |

@@ -1,5 +1,31 @@
 # Changelog
 
+## 2027-01-02
+
+### Defi
+
+- Defi pasa a la versión 0.22. En el overview, Cmd + Q cierra la app seleccionada con todas sus ventanas, y el puntero ya no selecciona ventanas.
+- `park_in_corners` está apagado. Las ventanas ocultas se guardan a los lados, porque en las esquinas a veces bloqueaban el foco con el ratón.
+- `scroll_gesture_speed` sube de 2.75 a 4.
+- La separación entre ventanas baja de 12 a 8 puntos.
+- La barra de menús muestra los workspaces como puntos sin nombre.
+- Caps + Espacio abre el overview. Si ya está abierto, va a lo seleccionado. Antes era con Caps + `.
+- Caps + X muestra u oculta el scratchpad. Caps + Cmd + X mete o saca la ventana. Antes era con Espacio.
+- Caps + Q / E ya no cambia el ancho. Se hace con Caps + R.
+
+### Finder
+
+- Todas las carpetas se abren en lista, con las columnas Name y Date Modified y las carpetas primero. Downloads muestra Date Added.
+- La barra de ruta está visible. La de pestañas está oculta.
+- La barra superior solo tiene las flechas de atrás y adelante.
+- La barra lateral ya no muestra Recents, Shared, Applications, AirDrop, iCloud Drive ni Network.
+
+## 2026-12-31
+
+### Defi
+
+- `mouse_follows_focus` está apagado. El puntero no se mueve al cambiar el foco con el teclado.
+
 ## 2026-12-27
 
 ### Defi
@@ -30,6 +56,12 @@
 ### Karabiner
 
 - Caps Lock envía Ctrl + Option, el `mod` de Defi.
+
+## 2026-12-22
+
+### Defi
+
+- Con `free_scroll`, dos dedos mueven el overview entero en cualquier dirección.
 
 ## 2026-12-21
 
