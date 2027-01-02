@@ -50,21 +50,20 @@ show_cheatsheet_on_modifier_hold = false
 [input]
 focus_follows_mouse = true
 focus_follows_mouse_delay_ms = 0
-mouse_follows_focus = false
 
 scroll_gestures = true
 scroll_gesture_fingers = 3
 scroll_gesture_modifier = "none"
-scroll_gesture_speed = 2.75
+scroll_gesture_speed = 4.0
 
 overview_gesture = true
 
 [layout]
 default_column_width = 0.5
 preset_column_widths = [0.5, 0.75, 1.0]
-gaps = 12
 center_focused_column = "on-overflow"
 always_center_single_column = true
+park_in_corners = false
 
 [layout.monitors."Built-in Retina Display"]
 default_column_width = 0.9
@@ -93,5 +92,4 @@ pinch_zoom = true
 free_scroll = true
 
 [menu_bar]
-indicator = "box"
-equal_width = false
+workspace_style = "none"
